@@ -8,4 +8,6 @@ As I was whiteboxing my level, I forgot about the 2nd lava pool I had planned, a
 
 Once I was finished whiteboxing, I used a premade tilemap (credited in the references page further on) and replaced the white boxes with them; I also added colliders so the player could walk on them.
 
+I then added the grates and the wind that blows the player up to the second floor.
+
 Th final bit of work I did before the playtesting session on March 15th was add buoyancy to the water, so the player could float.
